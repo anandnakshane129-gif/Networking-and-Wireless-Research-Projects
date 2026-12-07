@@ -1,0 +1,37 @@
+# Home Wi-Fi Detective
+
+## Day 1: Network Discovery
+
+### 1. Objective
+
+The objective of this experiment is to investigate the network configuration of a laptop connected to a Wi-Fi network.
+
+We aim to understand how a device gets its IP address, how it communicates with a network gateway, and how DNS helps resolve website names into IP addresses.
+
+### 2. Tools Used
+
+- Windows Laptop
+- Command Prompt (CMD)
+- Windows IP Configuration Utility
+
+### 3. Command Executed
+
+```cmd
+ipconfig /all
+```
+
+This command displays detailed network configuration information about the computer.
+
+### 4. Network Configuration Observations
+
+| Parameter | Observed Value |
+|---|---|
+| Network Adapter | Intel Wireless-AC 9461 |
+| IPv4 Address | 10.107.221.160 |
+| Subnet Mask | 255.255.255.0 |
+| Default Gateway | 10.107.221.39 |
+| DHCP Server | 10.107.221.39 |
+| DNS Server | 10.107.221.39 |
+| DHCP Enabled | Yes |
+
+Note: The MAC address was also identified in the command output. It is omitted here for privacy.
