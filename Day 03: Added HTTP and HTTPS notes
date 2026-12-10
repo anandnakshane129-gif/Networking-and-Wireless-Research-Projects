@@ -1,0 +1,130 @@
+# Day 03 – HTTP, HTTPS and Web Communication
+
+## 1. What is HTTP?
+HTTP stands for Hypertext Transfer Protocol.
+
+It is an application-layer protocol used for communication between web browsers (clients) and web servers.
+
+## 2. What is HTTPS?
+HTTPS stands for Hypertext Transfer Protocol Secure.
+
+It is the secure version of HTTP and uses TLS encryption to protect communication between clients and servers.
+
+## 3. Difference Between HTTP and HTTPS
+
+| HTTP | HTTPS |
+|---|---|
+| Data is not encrypted by HTTP itself | Data is encrypted using TLS |
+| Less secure | More secure |
+| Port 80 | Port 443 |
+| Uses http:// | Uses https:// |
+
+## 4. What is Client-Server Architecture?
+
+- Client: A device or application that requests a service.
+- Server: A computer or software that processes requests and provides services.
+
+Example: A browser is a client, while a web server provides website content.
+
+## 5. What is an HTTP Request?
+
+An HTTP request is a message sent by a client to a server to request a resource or perform an action.
+
+## 6. What is an HTTP Response?
+
+An HTTP response is a message sent by the server back to the client.
+
+It contains a status code, headers and sometimes a response body.
+
+## 7. HTTP Request Methods
+
+| Method | Purpose |
+|---|---|
+| GET | Retrieve data |
+| POST | Send data |
+| PUT | Replace or update a resource |
+| PATCH | Partially update a resource |
+| DELETE | Delete a resource |
+
+## 8. HTTP Status Codes
+
+| Code | Meaning |
+|---|---|
+| 200 | OK |
+| 201 | Created |
+| 301 | Moved Permanently |
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 403 | Forbidden |
+| 404 | Not Found |
+| 500 | Internal Server Error |
+| 503 | Service Unavailable |
+
+## 9. What is a URL?
+
+URL stands for Uniform Resource Locator.
+
+It is the address used to locate a resource on the internet.
+
+Example:
+https://www.example.com/products?id=10
+
+- https: Protocol
+- www: Subdomain
+- example.com: Domain
+- /products: Path
+- id=10: Query parameter
+
+## 10. What is TLS?
+
+TLS stands for Transport Layer Security.
+
+It protects communication between clients and servers by providing:
+- Encryption
+- Authentication
+- Data integrity
+
+## 11. What is an API?
+
+API stands for Application Programming Interface.
+
+It allows different software applications to communicate and exchange information.
+
+## 12. What is JSON?
+
+JSON stands for JavaScript Object Notation.
+
+It is a lightweight format used for exchanging data between applications.
+
+Example:
+
+{
+  "name": "Anand",
+  "technology": "Networking",
+  "day": 3
+}
+
+## 13. Common Network Ports
+
+| Port | Service |
+|---|---|
+| 80 | HTTP |
+| 443 | HTTPS |
+| 53 | DNS |
+| 22 | SSH |
+| 25 | SMTP |
+| 21 | FTP |
+
+## 14. What I Learned Today
+
+- Understood HTTP and HTTPS.
+- Learned client-server architecture.
+- Understood HTTP requests and responses.
+- Studied HTTP methods and status codes.
+- Learned about URLs and TLS.
+- Understood APIs and JSON.
+- Learned commonly used network ports.
+
+## Conclusion
+
+HTTP and HTTPS enable communication between browsers and web servers. HTTPS provides additional security through TLS encryption.
